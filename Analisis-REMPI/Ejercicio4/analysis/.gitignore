@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Office / temporales
+~$*
+*.tmp
+
+# Derivados voluminosos (el HTML y los PDF sí se versionan)
+outputs/figures_static/
+outputs/spectra/

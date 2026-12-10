@@ -1,0 +1,4 @@
+dataset,day,time,box_index,gate_center_us,label,color,bkg_box,notes
+main,220222,11h53m21s,1,22.463,bkg,,,user label 2026-11-27: bkg/153/184
+main,220222,11h53m21s,2,23.793,153,,,user label 2026-11-27: bkg/153/184
+main,220222,11h53m21s,3,26.085,184,,,user label 2026-11-27: bkg/153/184

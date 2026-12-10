@@ -1,0 +1,11 @@
+[laser]
+lamb_min = 313.000000E+0
+lamb_max = 319.000000E+0
+delta = 20.000000E-3
+ntrace = 8
+nscan = 8
+balayage = 1
+
+[temps]
+start = "30/09/2022, 15:43:36"
+end = "30/09/2022, 15:54:44"

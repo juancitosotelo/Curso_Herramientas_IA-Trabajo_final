@@ -1,0 +1,75 @@
+id,day,time,n_boxes,n_points,n_scans,bg_box,bg_status,bg_reason,bg_gate_us,power_valid,power_reason,all_max_diff,flags
+220222_1015,220222,1015,2,51,1,1,ok,"unique flat, low-level gate",17.059,True,valid laser-power trace,0,high_nan;few_scans;scan_count_differs_from_cfg
+220222_1119,220222,1119,3,63,2,1,ok,"unique flat, low-level gate",17.008,False,non-positive median; only 43% positive samples,5e-11,power_invalid;scan_count_differs_from_cfg
+220222_1153,220222,1153,3,376,8,1,ok,"unique flat, low-level gate",22.463,True,valid laser-power trace,7.5e-12,
+220222_1539,220222,1539,2,376,1,,none,no flat low-level gate (all gates carry signal or are unusable),,True,valid laser-power trace,0,high_nan;bg_none;few_scans;scan_count_differs_from_cfg
+220222_1542,220222,1542,2,376,2,1,ok,"unique flat, low-level gate",23.275,True,valid laser-power trace,0.000138,scan_count_differs_from_cfg
+220222_1610,220222,1610,2,376,4,1,ok,"unique flat, low-level gate",23.275,True,valid laser-power trace,7.25e-12,
+220222_1708,220222,1708,2,226,4,1,ok,"unique flat, low-level gate",23.275,True,valid laser-power trace,3.75e-12,
+220223_1027,220223,1027,2,76,4,1,ok,"unique flat, low-level gate",22.960,True,valid laser-power trace,3.47e-18,
+220223_1050,220223,1050,2,76,1,1,ok,"unique flat, low-level gate",22.960,True,valid laser-power trace,0,high_nan;few_scans;scan_count_differs_from_cfg
+220223_1053,220223,1053,2,76,4,1,ok,"unique flat, low-level gate",22.753,True,valid laser-power trace,7.5e-12,
+220223_1108,220223,1108,2,151,4,1,ok,"unique flat, low-level gate",22.753,True,valid laser-power trace,7.5e-12,
+220223_1145,220223,1145,2,151,1,1,ok,"unique flat, low-level gate",22.742,True,valid laser-power trace,0,high_nan;few_scans;scan_count_differs_from_cfg
+220223_1147,220223,1147,2,151,4,,ambiguous,"several equally flat gates: [1, 2]",,True,valid laser-power trace,7.5e-12,bg_ambiguous
+220223_1210,220223,1210,2,151,4,1,ok,"unique flat, low-level gate",22.767,True,valid laser-power trace,3.47e-18,
+220223_1328,220223,1328,2,501,8,1,ok,"unique flat, low-level gate",22.767,True,valid laser-power trace,6.25e-12,
+220223_1559,220223,1559,2,651,8,1,ok,"unique flat, low-level gate",22.767,True,valid laser-power trace,1.96e-05,
+220224_1047,220224,1047,3,701,7,,ambiguous,"several equally flat gates: [1, 2, 3]",,True,valid laser-power trace,9.17e-05,bg_ambiguous;scan_count_differs_from_cfg
+220224_1351,220224,1351,4,201,2,,ambiguous,"several equally flat gates: [1, 2, 3, 4]",,False,only 76% positive samples,0.000152,bg_ambiguous;power_invalid;scan_count_differs_from_cfg
+220224_1402,220224,1402,4,101,4,,ambiguous,"several equally flat gates: [2, 3]",,False,non-positive median; only 0% positive samples; trend/noise=2.1 < 3.0,0.000341,bg_ambiguous;power_invalid;scan_count_differs_from_cfg
+220224_1428,220224,1428,2,101,1,,none,non-finite gate level,,False,non-positive median; only 0% positive samples; trend/noise=0.2 < 3.0,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220224_1430,220224,1430,2,101,3,1,ok,"unique flat, low-level gate",23.882,False,non-positive median; only 0% positive samples; trend/noise=1.9 < 3.0,0.000281,power_invalid;scan_count_differs_from_cfg
+220224_1440,220224,1440,2,101,5,1,ok,"unique flat, low-level gate",23.882,False,non-positive median; only 8% positive samples,0.000101,power_invalid;scan_count_differs_from_cfg
+220224_1501,220224,1501,2,26,4,1,ok,"unique flat, low-level gate",23.882,True,valid laser-power trace,0.000405,scan_count_differs_from_cfg
+220224_1504,220224,1504,2,601,8,1,ok,"unique flat, low-level gate",23.882,False,non-positive median; only 26% positive samples,7.5e-12,power_invalid
+220225_1017,220225,1017,2,63,4,1,ok,"unique flat, low-level gate",23.786,False,trend/noise=2.9 < 3.0,7.5e-12,power_invalid
+220225_1029,220225,1029,2,601,8,1,ok,"unique flat, low-level gate",23.769,False,non-positive median; only 43% positive samples,6.25e-12,power_invalid
+220225_1338,220225,1338,2,601,8,1,ok,"unique flat, low-level gate",23.769,False,non-positive median; only 3% positive samples,7.5e-12,power_invalid
+220225_1639,220225,1639,2,376,1,1,ok,"unique flat, low-level gate",23.775,False,non-positive median; only 0% positive samples; trend/noise=1.9 < 3.0,0,high_nan;power_invalid;few_scans;scan_count_differs_from_cfg
+220225_1643,220225,1643,2,376,5,1,ok,"unique flat, low-level gate",23.775,True,valid laser-power trace,5.58e-05,scan_count_differs_from_cfg
+220419_1603,220419,1603,2,119,3,1,ok,"unique flat, low-level gate",23.730,True,valid laser-power trace,6.77e-05,scan_count_differs_from_cfg
+220419_1616,220419,1616,2,201,6,1,ok,"unique flat, low-level gate",23.730,True,valid laser-power trace,1.13e-05,scan_count_differs_from_cfg
+220420_1133,220420,1133,2,38,4,1,ok,"unique flat, low-level gate",17.801,False,non-positive median; only 0% positive samples; trend/noise=1.2 < 3.0,5e-11,power_invalid
+220420_1324,220420,1324,2,38,4,1,ok,"unique flat, low-level gate",18.511,False,non-positive median; only 0% positive samples; trend/noise=2.8 < 3.0,2.5e-12,power_invalid
+220420_1420,220420,1420,2,201,8,1,ok,"unique flat, low-level gate",23.793,True,valid laser-power trace,6.25e-12,
+220420_1621,220420,1621,2,201,4,1,ok,"unique flat, low-level gate",23.739,False,trend/noise=2.0 < 3.0,6.2e-05,power_invalid;scan_count_differs_from_cfg
+220420_1648,220420,1648,2,101,5,1,ok,"unique flat, low-level gate",23.739,False,trend/noise=2.3 < 3.0,0.000117,power_invalid;scan_count_differs_from_cfg
+220421_1428,220421,1428,2,101,3,2,ok,"unique flat, low-level gate",23.895,False,non-positive median; only 0% positive samples; trend/noise=2.6 < 3.0,0.000457,power_invalid;scan_count_differs_from_cfg
+220421_1453,220421,1453,2,101,2,1,ok,"unique flat, low-level gate",23.776,False,non-positive median; only 0% positive samples,0.000443,power_invalid;scan_count_differs_from_cfg
+220421_1532,220421,1532,2,101,4,1,ok,"unique flat, low-level gate",23.805,False,non-positive median; only 0% positive samples,0.000571,power_invalid;scan_count_differs_from_cfg
+220421_1555,220421,1555,2,101,2,,ambiguous,"several equally flat gates: [1, 2]",,False,non-positive median; only 0% positive samples; trend/noise=2.3 < 3.0,5e-12,bg_ambiguous;power_invalid;scan_count_differs_from_cfg
+220421_1610,220421,1610,2,101,2,,ambiguous,"several equally flat gates: [1, 2]",,False,non-positive median; only 0% positive samples; trend/noise=1.8 < 3.0,0.000352,bg_ambiguous;power_invalid;scan_count_differs_from_cfg
+220421_1621,220421,1621,2,1126,5,1,ok,"unique flat, low-level gate",23.575,False,only 59% positive samples,2.19e-05,power_invalid;scan_count_differs_from_cfg
+220422_1105,220422,1105,2,887,3,1,ok,"unique flat, low-level gate",23.517,True,valid laser-power trace,9.89e-05,scan_count_differs_from_cfg
+220422_1215,220422,1215,2,501,5,1,ok,"unique flat, low-level gate",23.517,True,valid laser-power trace,3.21e-05,scan_count_differs_from_cfg
+220422_1331,220422,1331,2,276,3,1,ok,"unique flat, low-level gate",23.517,True,valid laser-power trace,6.88e-05,scan_count_differs_from_cfg
+220422_1359,220422,1359,2,351,8,1,ok,"unique flat, low-level gate",23.517,True,valid laser-power trace,7.5e-12,
+220422_1551,220422,1551,2,501,8,1,ok,"unique flat, low-level gate",23.517,True,valid laser-power trace,2.24e-05,
+220422_1759,220422,1759,2,351,6,1,ok,"unique flat, low-level gate",23.517,True,valid laser-power trace,2.36e-05,scan_count_differs_from_cfg
+220422_1903,220422,1903,2,178,4,1,ok,"unique flat, low-level gate",23.517,True,valid laser-power trace,0.000226,scan_count_differs_from_cfg
+220426_1554,220426,1554,4,251,8,,ambiguous,"several equally flat gates: [1, 3, 4]",,True,valid laser-power trace,7.5e-12,bg_ambiguous
+220505_1409,220505,1409,2,76,1,,none,non-finite gate level,,True,valid laser-power trace,0,high_nan;bg_none;few_scans;scan_count_differs_from_cfg
+220505_1410,220505,1410,2,76,4,,none,no flat low-level gate (all gates carry signal or are unusable),,False,non-positive median; only 15% positive samples,0.000552,bg_none;power_invalid;scan_count_differs_from_cfg
+220505_1609,220505,1609,3,101,1,,none,non-finite gate level,,False,non-positive median; only 0% positive samples; trend/noise=1.2 < 3.0,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220505_1610,220505,1610,3,101,1,,none,non-finite gate level,,False,too few power samples,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220505_1611,220505,1611,3,101,1,,none,non-finite gate level,,False,non-positive median; only 0% positive samples; trend/noise=2.6 < 3.0,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220505_1612,220505,1612,3,101,3,2,ok,"unique flat, low-level gate",23.957,False,non-positive median; only 0% positive samples,0.000123,power_invalid;scan_count_differs_from_cfg
+220505_1625,220505,1625,3,26,1,,none,non-finite gate level,,False,too few power samples,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220505_1628,220505,1628,2,26,2,,ambiguous,"several equally flat gates: [1, 2]",,False,non-positive median; only 0% positive samples; trend/noise=1.4 < 3.0,5e-12,bg_ambiguous;power_invalid;scan_count_differs_from_cfg
+220505_1631,220505,1631,2,26,8,1,ok,"unique flat, low-level gate",23.836,False,non-positive median; only 0% positive samples; trend/noise=1.1 < 3.0,7.5e-12,power_invalid
+220505_1639,220505,1639,2,601,4,1,ok,"unique flat, low-level gate",23.836,False,non-positive median; only 0% positive samples,0.000395,power_invalid;scan_count_differs_from_cfg
+220506_1021,220506,1021,2,51,1,,none,no flat low-level gate (all gates carry signal or are unusable),,False,non-positive median; only 0% positive samples,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220506_1023,220506,1023,2,20,8,,ambiguous,"several equally flat gates: [1, 2]",,False,non-positive median; only 0% positive samples,6.25e-12,bg_ambiguous;power_invalid
+220506_1029,220506,1029,2,1201,8,1,ok,"unique flat, low-level gate",23.856,False,non-positive median; only 0% positive samples,7.62e-12,power_invalid
+220506_1626,220506,1626,2,1201,1,,none,no flat low-level gate (all gates carry signal or are unusable),,False,non-positive median; only 13% positive samples,0,bg_none;power_invalid;few_scans
+220628_1016,220628,1016,2,101,1,,none,non-finite gate level,,False,non-positive median; only 0% positive samples; trend/noise=1.6 < 3.0,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220930_1543,220930,1543,4,301,2,1,ok,"unique flat, low-level gate",23.732,False,only 56% positive samples; trend/noise=1.8 < 3.0,0.000634,power_invalid;scan_count_differs_from_cfg
+220930_1555,220930,1555,4,176,2,1,ok,"unique flat, low-level gate",23.732,False,only 60% positive samples; trend/noise=2.8 < 3.0,8.52e-05,power_invalid;scan_count_differs_from_cfg
+220930_1605,220930,1605,5,226,3,1,ok,"unique flat, low-level gate",23.670,False,only 54% positive samples; trend/noise=1.9 < 3.0,5e-11,power_invalid;scan_count_differs_from_cfg
+220930_1625,220930,1625,3,376,1,,none,non-finite gate level,,False,only 73% positive samples; trend/noise=2.4 < 3.0,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220930_1628,220930,1628,3,376,1,,none,non-finite gate level,,False,too few power samples,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg
+220930_1629,220930,1629,3,376,4,,none,no flat low-level gate (all gates carry signal or are unusable),,False,only 55% positive samples; trend/noise=2.0 < 3.0,0.000225,bg_none;power_invalid;scan_count_differs_from_cfg
+221003_1234,221003,1234,5,651,5,,ambiguous,"several equally flat gates: [1, 5]",,False,only 55% positive samples; trend/noise=1.8 < 3.0,0.000539,bg_ambiguous;power_invalid;scan_count_differs_from_cfg
+221003_1507,221003,1507,5,651,8,,ambiguous,"several equally flat gates: [1, 5]",,False,only 55% positive samples; trend/noise=2.1 < 3.0,7.14e-12,bg_ambiguous;power_invalid
+221003_1800,221003,1800,5,651,1,,none,no flat low-level gate (all gates carry signal or are unusable),,False,only 51% positive samples; trend/noise=2.1 < 3.0,0,high_nan;bg_none;power_invalid;few_scans;scan_count_differs_from_cfg

@@ -1,0 +1,6 @@
+# Python 3.12+ (tomllib is in the standard library)
+numpy==2.5.4
+pandas==3.0.6
+matplotlib==3.11.2
+plotly==7.1.0
+scipy==1.18.1

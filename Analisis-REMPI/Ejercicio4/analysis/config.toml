@@ -1,0 +1,43 @@
+# REMPI analysis configuration. All paths are relative to this file's folder (analysis/).
+
+[paths]
+root = ".."                # folder containing the raw date folders
+out = "outputs"            # all derived artefacts go here
+species_map = "species_map.csv"
+skill_root = "C:/Users/niedo/.config/opencode/skills/scientific-visualization"
+
+[background]
+# A gate is background-like when its relative scatter (MAD/median) is small,
+# its level is at/below the lowest gate, and it is not tied with another flat gate.
+max_mad_fraction = 0.05    # MAD/median ceiling for "flat"
+tie_factor = 1.10          # gates within factor of the smallest MAD/median are tied
+level_factor = 1.20        # level must be <= this factor of the lowest gate median
+min_points = 20            # minimum finite points to judge a gate
+# max_level = 0.05         # optional absolute ceiling on the background level (omit = unused)
+
+[scans]
+all_tolerance = 1.0e-3     # max |ALL - mean(SCN)| tolerated
+max_nan_fraction = 0.20    # above this, flag the measurement as incomplete
+min_scans = 2              # below this, no uncertainty band is shown
+
+[power]
+min_positive_fraction = 0.90
+# Validity is judged after removing the wavelength trend: a flat/noisy trace is invalid,
+# a smooth trend is valid even when its overall CV is large.
+smooth_window = 11         # moving-median window (wavelength points) for detrending
+min_trend_snr = 3.0        # (p95-p5 of smoothed trace) / MAD(residuals)
+min_power_fraction = 0.20  # mask points where P < this fraction of reference power
+
+[figures]
+style = "minimal"
+palette = "okabe_ito_on_white"
+dpi = 300
+width_mm = 180.0
+dashboard_measurements_per_page = 0  # 0 = all measurements in one dashboard
+
+[discovery]
+# Exploratory feature screen used by the day overview and peak table.
+peak_sigma = 5.0          # peak height above trace median, in MAD units
+peak_min_distance_nm = 0.3
+peak_integration_nm = 0.5  # half-window for the approximate peak area
+heatmap_bin_nm = 0.5       # wavelength bin for the day signal map
